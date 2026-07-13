@@ -1,0 +1,6 @@
+from enum import Enum
+
+class JobStatus(Enum):
+    FALLBACK_REQUIRED = "FALLBACK_REQUIRED"
+    FALLBACK_PASSED = "FALLBACK_PASSED"
+    FALLBACK_FAILED = "FALLBACK_FAILED"
